@@ -32,14 +32,14 @@ Welcome to the minhapagina wiki!
 <section id="quem somos">
 <div class "container fluid quem somos text-center margin">
 <h3> Quem somos</h3>
-<img src="img/fotos-judith.jpg" class"redounded-circle" width "200" heigth "300">
+<img src="img/fotos-aline1.jpg" class"redounded-circle" width "100" heigth "200">
 <selection id="parceiros">
 <div class "container fluid text margin">
 <h3> Parceiros</h3>
  <div class"container">
 <div class "row">
 <div clas col md 4>
-<img src="img/fotos-mix.jpg" width "100%">
+<img src="img/fotos-mix.jpg" width "50%">
 </div>
 
 
