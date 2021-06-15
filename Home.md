@@ -12,10 +12,6 @@
 <h2><img src="https://i.pinimg.com/originals/31/68/7e/31687ede1e39f243d7276159ce5c99de.gif"
  </h2>
 
-<script>
-
-const $buttom-document.getElement ById ('btn');
-const $ 
 
 
 
